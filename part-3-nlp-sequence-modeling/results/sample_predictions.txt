@@ -1,0 +1,42 @@
+--- Sample Predictions (TF-IDF + Logistic Regression) ---
+
+Customer Text : I am checking if there is any scheduled maintenance today.
+Predicted     : neutral
+True Label    : neutral
+--------------------------------------------------
+Customer Text : The app experience is smooth and reliable. I appreciate the quick response.
+Predicted     : positive
+True Label    : positive
+--------------------------------------------------
+Customer Text : Can you confirm whether my ticket has been assigned?
+Predicted     : neutral
+True Label    : neutral
+--------------------------------------------------
+Customer Text : I have raised multiple tickets but nobody has fixed the problem. My ticket number is 88027.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
+Customer Text : Billing is incorrect and I was charged twice this month.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
+Customer Text : I want to cancel because the service quality is poor and unreliable.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
+Customer Text : The internet speed is slow and customer care is not helping.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
+Customer Text : Can you share the status of my router request?
+Predicted     : neutral
+True Label    : neutral
+--------------------------------------------------
+Customer Text : The product quality is bad and I regret purchasing it.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
+Customer Text : I have raised multiple tickets but nobody has fixed the problem. My ticket number is 57951.
+Predicted     : negative
+True Label    : negative
+--------------------------------------------------
